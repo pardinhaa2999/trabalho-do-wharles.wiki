@@ -121,7 +121,7 @@ documento.*
 ***Saída:** Mensagem de confirmação bem sucedido da modificação caso tenha
 sido efetuado com sucesso, senão, mensagem de erro.*
 
-#*• RF. 6: Exclusão de Documento*
+# *• RF. 6: Exclusão de Documento*
 
 ***Descrição:** O moderador pode efetuar a exclusão de documentos.*
 
