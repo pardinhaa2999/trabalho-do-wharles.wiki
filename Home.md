@@ -1,0 +1,147 @@
+*Resolução de Problema de PCs*
+
+*Levantamento de Requisitos*
+
+*DOCUMENTO X-0001*
+*NOME DO ANALISTA*
+*ÚLTIMA ATUALIZAÇÃO: 00/12/2024*
+
+*CONTROLE DE MUDANÇA E VERSÃO*
+|Versão|Data|Mudança|Responsavel|
+|------|----|-------|----------|
+|00.01|25/OUT/2024|Criação da Documentação|Back end 2|
+|00.02|01/OUT/2024|Registro dos Requisitos|Analista|
+|00.03|22/NOV/2024|Revisão dos Requisitos com Clientes|Analista/Back end 2|
+|00.04|29/NOV/2024|Registro de dados de pequisa|Back end 2|
+|00.05|06/DEZ/2024|Registro dos de dados|Back end, Analista e Back end 2|
+|00.06|
+
+*Responsável*
+|Nome|Função|
+|----|------|
+|KELVIN KAWAN DO NASCIMENTO SILVA|Back end|
+|GABRIEL FEITOSA SILVA MATOS|Front end|
+|SARA RAQUEL SOUSA MORAIS|Analista|
+|SAUL DOUGLAS DE SOUSA|BACK END 2|
+
+*INDICE*
+1. INTRODUÇÃO                  4
+2. VISÃO GERAL DO PRODUTO      5
+3. PREMISSAS E RESTRIÇÕES      6
+4. REQUISITOS FUNCIONAIS       7
+5. REQUISITOS NÃO FUNCIONAIS   8
+
+
+
+
+
+
+
+
+***1. Visão Geral do Produto***
+
+*Este documento contém a especialização de requisitos para o sistema WEB (Tec Help IFPI), que armazenará armazenará os documentos num banco de dados onde
+só usuários cadastrados poderão ter acesso dos mesmos.*
+
+***1.1 Situação atual***
+
+*O cliente utiliza arquivo físico, sem controle de permissão e problemas de
+armazenamento com segurança.*
+
+***1.2 Situação proposta***
+
+*Gerenciamento de Documentos: inserir, modificar, excluir, consultar e resgatar os
+documentos do banco de dados. Gerenciamento de Usuários: cadastrar, modificar e
+excluir usuário do sistema.*
+
+***2. Premissas***
+
+*O sistema opera com uma máquina servidor que gerencia o banco de dados e
+controla o acesso das pessoas que estão devidamente logadas no sistema.*
+
+***3. Restrições***
+
+*O sistema não permitirá o acesso aos documentos por pessoas não cadastradas
+no sistema.*
+
+***4. Requisitos Funcionais***
+
+# *RF. 1: Cadastro de Usuario*
+
+***Descrição:** Somente o moderador do site poderá alterar os dados das
+estrutura do sistema.*
+
+***Entrada:** E_mail e Senha.*
+
+***Processo:** O cadastro será incluído no banco de dados.*
+
+***Saída**: Mensagem de confirmação bem sucedido do cadastro caso tenha
+sido efetuado com sucesso, senão, mensagem de erro.*
+
+# *• RF. 2: Modificação de Cadastrado de Usuário*
+
+***Descrição:** O usuário entra com o campo onde ele deseja modificar e o modifica.*
+
+***Entrada:** Campo desejado e o novo dado, senha.*
+
+***Saída:** Mensagem de confirmação bem sucedido da modificação do cadastro
+caso tenha sido efetuado com sucesso, senão, mensagem de erro.*
+
+# *• RF 3: Exclusão do Cadastro de Usuário*
+
+***Descrição:** O moderador do site poderá excluir o cadastro dos usuários.*
+
+***Entrada:** Nome de usuário*
+
+***Processo:** O sistema verifica se o usuário é cadastrado, se for o usuário é*
+
+*excluído.*
+
+***Saída:** Mensagem de confirmação bem sucedido da exclusão do cadastro
+caso tenha sido efetuado com sucesso, senão, mensagem de erro.*
+
+# *• RF. 4: Inserção de Documentos*
+
+***Descrição:** Os usuários cadastrados podem inserir documentos com suas
+descrições.*
+
+***Entrada:** Autor(es), título, palavras-chaves, resumo, local de aplicação,
+upload dos documentos.*
+
+***Processo:** O sistema insere todos esses dados no no banco de dados.*
+
+# *• RF.5: Modificação de Documento*
+
+***Descrição:** O usuário não pode fazer alteração na descrição do
+documento.*
+
+***Entrada:** Campo desejado e o novo dado.?*
+***Processo:** Atualização da descrição do documento no banco de dados.*
+
+***Saída:** Mensagem de confirmação bem sucedido da modificação caso tenha
+sido efetuado com sucesso, senão, mensagem de erro.*
+
+#*• RF. 6: Exclusão de Documento*
+
+***Descrição:** O moderador pode efetuar a exclusão de documentos.*
+
+***Entrada:** Título Processo: O sistema busca o título no banco de dados, caso
+ele encontre ele exclui o documento.*
+
+*Saída: Mensagem de confirmação bem sucedido da exclusão do documento
+caso tenha sido efetuado com sucesso, senão, mensagem de erro.*
+
+# *• RF. 7: Consulta e Resgate de Documentos*
+
+***Descrição:** O usuário não pode buscar um determinado documento de sua
+escolha através de qualquer campo.*
+
+***Entrada:** Campo não será disponível para o usuário (autor, título,
+palavra-chave ou local de aplicação) ao qual o usuário deseja fazer a busca
+e o parâmetro de busca.*
+
+***Processo:** O sistema busca os documentos referentes ao parâmetro de
+busca e retorna ao usuário.*
+
+***Saída:** Os documentos referentes à busca e o link para se efetuar o
+download, senão mensagem de que não foi encontrado nenhum documento.*
