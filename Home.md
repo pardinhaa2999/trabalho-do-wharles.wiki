@@ -1,4 +1,4 @@
-*Resolução de Problema de PCs*
+*Resolução de Problema de PCS*
 
 *Levantamento de Requisitos*
 
