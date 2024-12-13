@@ -1,6 +1,13 @@
-*Resolução de Problema de PCS*
 
-*Levantamento de Requisitos*
+<img src="https://github.com/user-attachments/assets/3b16ca1e-10bb-4fe4-9aa4-21d832463646" alt="C:\Users\SAUL\Downloads\PROBLEM REPORT.png" width="280"/>
+
+
+
+
+
+# *Resolução de Problema de PCS*
+
+## *Levantamento de Requisitos*
 
 *DOCUMENTO X-0001*
 *NOME DO ANALISTA*
@@ -14,7 +21,7 @@
 |00.03|22/NOV/2024|Revisão dos Requisitos com Clientes|Analista/Back end 2|
 |00.04|29/NOV/2024|Registro de dados de pequisa|Back end 2|
 |00.05|06/DEZ/2024|Registro dos de dados|Back end, Analista e Back end 2|
-|00.06|
+|00.06|13/DEZ/2024|
 
 *Responsável*
 |Nome|Função|
