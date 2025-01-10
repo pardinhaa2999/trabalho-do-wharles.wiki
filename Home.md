@@ -47,29 +47,23 @@
 
 ***1. Visão Geral do Produto***
 
-*Este documento contém a especialização de requisitos para o sistema WEB (Tec Help IFPI), que armazenará armazenará os documentos num banco de dados onde
-só usuários cadastrados poderão ter acesso dos mesmos.*
+*O Produto em questão será uma aplicação mobile (Tec Help IFPI) que servirá para Resolver problemas e defeitos que os computadores apresentarem, nos Institutos Federais do Piauí - PI.*
 
 ***1.1 Situação atual***
 
-*O cliente utiliza arquivo físico, sem controle de permissão e problemas de
-armazenamento com segurança.*
+*O único meio de comunicação é presencial,mas nem sempre encontramos os técnicos.*
 
 ***1.2 Situação proposta***
 
-*Gerenciamento de Documentos: inserir, modificar, excluir, consultar e resgatar os
-documentos do banco de dados. Gerenciamento de Usuários: cadastrar, modificar e
-excluir usuário do sistema.*
+*Criar um aplicativo Mobile para enviar uma solicitação para averiguar e solucionar os problemas e uma aplicação WEB para receber as solicitações de problemas enviadas pelos os usuários.*
 
 ***2. Premissas***
 
-*O sistema opera com uma máquina servidor que gerencia o banco de dados e
-controla o acesso das pessoas que estão devidamente logadas no sistema.*
+*O sistema permitirá que o usuário (aluno, Professor), que esteja cadastrado no Campus possa solicitar o atendimento para solucionar o problema das máquinas. Somente o técnico poderá retirar a permissão de quem está pedindo a solicitação para resolução das máquinas que  estão cadastrado no Campus.*
 
 ***3. Restrições***
 
-*O sistema não permitirá o acesso aos documentos por pessoas não cadastradas
-no sistema.*
+*O sistema só permitirá que os usuários sejam pessoas cadastradas e ativas no Campus em questão.*
 
 ***4. Requisitos Funcionais***
 
