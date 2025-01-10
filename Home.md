@@ -152,3 +152,5 @@ busca e retorna ao usuário.*
 
 ***Saída:** Os documentos referentes à busca e o link para se efetuar o
 download, senão mensagem de que não foi encontrado nenhum documento.*
+
+![Diagrama Resolucoes de Pcs  drawio](https://github.com/user-attachments/assets/e91e487a-31b8-4c6e-82db-3d671c1cd8d2)
