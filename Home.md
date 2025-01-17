@@ -14,24 +14,23 @@
 *CONTROLE DE MUDANÇA E VERSÃO*
 |Versão|Data|Mudança|
 |------|----|-------|
-|00.01|25/OUT/2024|Criação da Documentação|
-|00.02|01/OUT/2024|Registro dos Requisitos|
-|00.03|22/NOV/2024|Revisão dos Requisitos com Clientes|
-|00.04|29/NOV/2024|Registro de dados de pequisa|
-|00.05|06/DEZ/2024|Registro dos de dados|
-|00.06|13/DEZ/2024|Verificação de andamento de design|
-|00.07|20/DEZ/2024|Análise e formatação do Documento|
-|00.08|08/DEZ/2024|Avaliação de correção de dados|
-|00.09|10/JAN/2025|Acréscimo de informação|
-|00.10|17/JAN/2025|
+|00.01|25/OUT/2024|Criação da Documentação.|
+|00.02|01/OUT/2024|Registro dos Requisitos.|
+|00.03|22/NOV/2024|Revisão dos Requisitos com Clientes.|
+|00.04|29/NOV/2024|Registro de dados de pequisa.|
+|00.05|06/DEZ/2024|Registro dos de dados.|
+|00.06|13/DEZ/2024|Verificação de andamento de design.|
+|00.07|20/DEZ/2024|Análise e formatação do Documento.|
+|00.08|08/DEZ/2024|Avaliação de correção de dados.|
+|00.09|10/JAN/2025|Acréscimo de informação.|
+|00.10|17/JAN/2025|Estudo de teste da aplicação com analise dos erros e correção.|
 
---
 
 *Responsável*
 |Nome|Função|E-mail|
 |----|------|------|
 |KELVIN KAWAN DO NASCIMENTO SILVA|Back end|caang.2023119minf0016@aluno.ifpi.edu.br|
-|GABRIEL FEITOSA SILVA MATOS|Front end|
+|GABRIEL FEITOSA SILVA MATOS|Front end|caang.2023119minf0029@aluno.ifpi.edu.br|
 |SARA RAQUEL SOUSA MORAIS|Analista|caang.2023119minf0001@aluno.ifpi.edu.br|
 |SAUL DOUGLAS DE SOUSA|BACK END 2|caang.2023119minf0015@aluno.ifpi.edu.br|
 
